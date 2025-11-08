@@ -1,0 +1,19 @@
+# Node and Expo build artifacts
+node_modules/
+.expo/
+dist/
+build/
+web-build/
+*.log
+
+# macOS / Windows system files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Metro cache
+.expo-shared/
